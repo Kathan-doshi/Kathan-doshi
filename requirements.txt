@@ -1,0 +1,58 @@
+# Core
+pydantic>=2.7
+pydantic-settings>=2.2
+uvloop; sys_platform != 'win32'
+loguru>=0.7
+rich>=13.7
+
+# Audio / STT / TTS
+openai-whisper>=20240930
+sounddevice>=0.4
+soundfile>=0.12
+pyaudio>=0.2.14
+piper-tts @ git+https://github.com/rhasspy/piper#subdirectory=src/python
+librosa>=0.10
+webrtcvad>=2.0.10
+
+# LLM / HTTP
+httpx>=0.27
+websockets>=12
+sseclient-py>=1.8
+
+# Vision / OCR
+opencv-python>=4.10
+pytesseract>=0.3.10
+mss>=9.0.1
+pillow>=10.3
+
+# ML Utils
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.5
+
+# Automation & System Control
+pyautogui>=0.9
+psutil>=6.0
+pycaw; sys_platform == 'win32'
+python-xlib; sys_platform == 'linux'
+
+# Data & Storage
+tinydb>=4.8
+
+# Spotify
+spotipy>=2.24
+
+# Sentiment
+vaderSentiment>=3.3.2
+textblob>=0.18
+
+# CLI / TUI
+typer[all]>=0.12
+prompt-toolkit>=3.0
+
+# Dev
+black>=24.8
+ruff>=0.6
+mypy>=1.11
+pytest>=8.3
+
