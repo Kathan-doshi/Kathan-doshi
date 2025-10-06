@@ -1,0 +1,111 @@
+{
+  "user": {
+    "name": "Kathan",
+    "location": {
+      "city": "Ahmedabad",
+      "country": "India",
+      "timezone": "Asia/Kolkata"
+    },
+    "preferences": {
+      "wake_word": "yui",
+      "chat_activation_phrase": "let's chat",
+      "address_style": "mixed"
+    }
+  },
+  "apis": {
+    "openweathermap": {
+      "api_key": "YOUR_OPENWEATHERMAP_API_KEY_HERE",
+      "base_url": "http://api.openweathermap.org/data/2.5"
+    },
+    "spotify": {
+      "client_id": "YOUR_SPOTIFY_CLIENT_ID",
+      "client_secret": "YOUR_SPOTIFY_CLIENT_SECRET"
+    }
+  },
+  "models": {
+    "llm": {
+      "provider": "ollama",
+      "model": "llama3",
+      "base_url": "http://localhost:11434"
+    },
+    "vision": {
+      "provider": "llava",
+      "model": "llava:7b"
+    },
+    "emotion_recognition": {
+      "model_path": "assets/models/emotion_model.onnx"
+    }
+  },
+  "audio": {
+    "tts": {
+      "provider": "piper",
+      "voice": "en_US-amy-medium",
+      "voice_path": "assets/voices/en_US-amy-medium.onnx"
+    },
+    "stt": {
+      "provider": "whisper",
+      "model": "base"
+    },
+    "wake_word": {
+      "model_path": "assets/models/wake_word_model.pickle",
+      "sensitivity": 0.5
+    }
+  },
+  "system": {
+    "memory": {
+      "conversational_journal_path": "data/conversational_journal.json",
+      "key_facts_path": "data/key_facts.json",
+      "max_journal_entries": 100
+    },
+    "proactive_rules": {
+      "weather_updates": {
+        "enabled": false,
+        "frequency": "hourly",
+        "last_check": null
+      },
+      "news_updates": {
+        "enabled": false,
+        "topics": ["technology", "science"],
+        "frequency": "daily"
+      },
+      "reminders": {
+        "work_breaks": {
+          "enabled": false,
+          "interval_minutes": 60,
+          "message": "Time for a quick break, master!"
+        }
+      }
+    }
+  },
+  "vision": {
+    "webcam": {
+      "device_id": 0,
+      "resolution": [640, 480],
+      "fps": 30
+    },
+    "screen_capture": {
+      "buffer_seconds": 10,
+      "quality": "medium"
+    }
+  },
+  "skills": {
+    "system_control": {
+      "enabled": true,
+      "automation_level": "advanced"
+    },
+    "media_control": {
+      "enabled": true,
+      "spotify_integration": true,
+      "vlc_integration": true
+    },
+    "web_skills": {
+      "enabled": true,
+      "search_provider": "google"
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file_path": "logs/yui.log",
+    "max_file_size": "10MB"
+  }
+}
