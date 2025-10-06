@@ -1,0 +1,42 @@
+# Configuration with sensitive data
+config.json
+
+# Virtual environment
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data and models
+/assets/models/
+/data/memory/*.json
+!/data/memory/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+/sounds/*.wav
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screen recordings
+/data/screen_buffer/
