@@ -1,0 +1,59 @@
+{
+  "user": {
+    "name": "Kathan",
+    "location": "Ahmedabad, India",
+    "timezone": "Asia/Kolkata"
+  },
+  "api_keys": {
+    "openweathermap": "YOUR_API_KEY_HERE",
+    "spotify_client_id": "YOUR_CLIENT_ID_HERE",
+    "spotify_client_secret": "YOUR_CLIENT_SECRET_HERE"
+  },
+  "models": {
+    "ollama": {
+      "base_url": "http://localhost:11434",
+      "model": "llama3"
+    },
+    "whisper": {
+      "model_size": "base",
+      "language": "en"
+    },
+    "piper": {
+      "model_path": "assets/models/en_US-lessac-medium.onnx",
+      "voice": "en_US-lessac-medium"
+    },
+    "llava": {
+      "model": "llava"
+    },
+    "yolo": {
+      "model_path": "assets/models/yolov8n.pt"
+    }
+  },
+  "audio": {
+    "wake_word": "hey yui",
+    "conversation_trigger": "let's chat",
+    "exit_conversation": "that's all",
+    "microphone_index": null,
+    "sample_rate": 16000,
+    "energy_threshold": 300
+  },
+  "proactive_rules": {
+    "enabled": true,
+    "rules": []
+  },
+  "memory": {
+    "journal_path": "data/memory/journal.json",
+    "facts_path": "data/memory/facts.json",
+    "max_journal_entries": 100
+  },
+  "vision": {
+    "camera_index": 0,
+    "screen_buffer_seconds": 10,
+    "fps": 2
+  },
+  "preferences": {
+    "verbose": false,
+    "auto_greet": true,
+    "proactive_suggestions": true
+  }
+}
