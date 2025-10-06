@@ -1,0 +1,77 @@
+# Configuration files with sensitive data
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (large)
+assets/models/
+*.onnx
+*.pt
+*.pkl
+*.bin
+*.safetensors
+
+# Data files
+data/conversations.json
+data/user_facts.json
+data/temp/
+sounds/generated/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+tmp/
+.tmp/
+
+# Screen recordings and buffers
+recordings/
+*.mp4
+*.avi
+*.mkv
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg

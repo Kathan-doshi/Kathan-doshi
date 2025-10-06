@@ -1,0 +1,90 @@
+{
+  "user": {
+    "name": "Kathan",
+    "location": "Ahmedabad, India",
+    "timezone": "Asia/Kolkata",
+    "preferred_address": ["master", "sir", "Kathan"]
+  },
+  "api_keys": {
+    "openweather_api_key": "your_openweather_api_key_here",
+    "spotify_client_id": "your_spotify_client_id_here",
+    "spotify_client_secret": "your_spotify_client_secret_here"
+  },
+  "models": {
+    "llm": {
+      "model_name": "llama3",
+      "ollama_host": "http://localhost:11434",
+      "temperature": 0.7,
+      "max_tokens": 2048
+    },
+    "tts": {
+      "voice_model": "assets/voices/en_US-lessac-medium.onnx",
+      "speed": 1.0,
+      "volume": 0.8
+    },
+    "stt": {
+      "model_size": "base",
+      "language": "en"
+    },
+    "vision": {
+      "vlm_model": "llava",
+      "object_detection_model": "yolov8n.pt"
+    },
+    "emotion": {
+      "model_path": "assets/emotion_model.pkl"
+    }
+  },
+  "wake_words": {
+    "standard": ["yui", "hey yui"],
+    "conversational_mode": ["let's chat", "conversation mode"],
+    "stop_conversation": ["that's all", "stop conversation", "goodbye yui"]
+  },
+  "proactive_rules": {
+    "enabled": true,
+    "rules": [
+      {
+        "id": "morning_greeting",
+        "name": "Morning Greeting",
+        "description": "Greet user in the morning",
+        "trigger": "time_based",
+        "conditions": {"time": "08:00", "days": ["monday", "tuesday", "wednesday", "thursday", "friday"]},
+        "enabled": true,
+        "permission_granted": false
+      },
+      {
+        "id": "work_break_reminder",
+        "name": "Work Break Reminder",
+        "description": "Remind user to take breaks during work",
+        "trigger": "activity_based",
+        "conditions": {"continuous_work_time": 120},
+        "enabled": false,
+        "permission_granted": false
+      }
+    ]
+  },
+  "system": {
+    "webcam_device": 0,
+    "microphone_device": null,
+    "speaker_device": null,
+    "screen_recording": {
+      "enabled": true,
+      "buffer_duration": 10,
+      "fps": 5
+    },
+    "conversation_mode": {
+      "timeout_minutes": 30,
+      "speaker_identification": true
+    }
+  },
+  "memory": {
+    "journal_max_entries": 1000,
+    "fact_database_path": "data/user_facts.json",
+    "conversation_history_path": "data/conversations.json"
+  },
+  "personality": {
+    "energy_level": 0.8,
+    "empathy_sensitivity": 0.7,
+    "proactivity_level": 0.6,
+    "formality_level": 0.3
+  }
+}
