@@ -1,0 +1,62 @@
+{
+  "user": {
+    "name": "Kathan",
+    "preferred_salutations": ["master", "sir", "Kathan"],
+    "location": {
+      "city": "Ahmedabad",
+      "country": "India"
+    },
+    "primary_speaker_voiceprint": null
+  },
+  "paths": {
+    "assets_dir": "./assets",
+    "sounds_dir": "./sounds",
+    "data_dir": "./data",
+    "logs_dir": "./data/logs",
+    "replay_dir": "./data/replay"
+  },
+  "models": {
+    "llm": {
+      "provider": "ollama",
+      "model": "llama3:8b",
+      "endpoint": "http://localhost:11434"
+    },
+    "stt": {
+      "provider": "whisper",
+      "model": "base",
+      "device": "cpu"
+    },
+    "tts": {
+      "provider": "piper",
+      "voice": "en_US-amy-low",
+      "sample_rate": 22050
+    },
+    "ser": {
+      "provider": "opensmile-heuristic",
+      "model": null
+    },
+    "vision": {
+      "vlm": "llava",
+      "object_detector": "yolov5"
+    }
+  },
+  "proactive_rules": [
+    {
+      "id": "media_recommendations",
+      "description": "Recommend new songs weekly based on listening history",
+      "enabled": false,
+      "permission_granted": false
+    }
+  ],
+  "integrations": {
+    "spotify": {
+      "client_id": "",
+      "client_secret": "",
+      "redirect_uri": "http://localhost:8080/callback"
+    },
+    "openweathermap": {
+      "api_key": "",
+      "units": "metric"
+    }
+  }
+}
